@@ -22,7 +22,7 @@ His method, Blugen, wraps non-deterministic AI generation in deterministic bluep
 
 ## Expertise
 
-- Harness-only development since summer 2025: every change runs through an agent harness (Claude Code, Cursor, Codex, Devin) with custom agents, skills, hooks, guards and MCP connectors packaged as plugins
+- Harness-only development since summer 2025: every change runs through an agent harness (Claude Code, Grok Build, Codex, Devin) with custom agents, skills, hooks, guards and MCP connectors packaged as plugins
 - AI SDLC transformation: harness assessment, a delivery baseline tied to a business metric, agent-driven QA and ticket-to-PR flows
 - LLM products and RAG pipelines on OpenAI, Anthropic, Gemini, Perplexity and Grok APIs, with multi-engine fan-out, failure isolation and run cost observability
 - Real-time AI agents: live transcript analysis, speech synthesis and audio interview recovery (Recall.ai, ElevenLabs, Retell)
@@ -77,7 +77,7 @@ Built the Python RPA library ecosystem: intelligent document processing, browser
 
 **Languages:** Python (since 2007), TypeScript/JavaScript, Go, C/C++, SQL
 
-**AI/ML:** Claude Code, Cursor, Codex, Devin, MCP, OpenAI, Anthropic, Gemini, Perplexity and Grok APIs, LangChain, RAG pipelines, Pinecone, Firecrawl, Recall.ai, ElevenLabs, Retell, prompt engineering, Robot Framework, RPA, OCR, IDP
+**AI/ML:** Claude Code, Grok Build, Codex, Devin, MCP, OpenAI, Anthropic, Gemini, Perplexity and Grok APIs, LangChain, RAG pipelines, Pinecone, Firecrawl, Recall.ai, ElevenLabs, Retell, prompt engineering, Robot Framework, RPA, OCR, IDP
 
 **Web:** FastAPI, Django, Flask, React/Next.js, Node.js/NestJS, jQuery
 
